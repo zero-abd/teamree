@@ -19,7 +19,7 @@
     "worker:dev": "wrangler dev"
   },
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20260911.1",
@@ -27,6 +27,6 @@
     "@types/ws": "^8.5.0",
     "typescript": "^5.7.0",
     "vitest": "^4.1.11",
-    "wrangler": "^4.131.1"
+    "wrangler": "^4.172.1"
   }
 }
